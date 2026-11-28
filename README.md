@@ -1,4 +1,4 @@
-# alexblair.au: personal website
+# alexblair.dev: personal website
 
 A one-page personal site, built in the style of eric-weinstein.com. It's plain HTML and CSS, so there's no framework, no build step and nothing to update or patch. Hosting is free on GitHub Pages. The only cost is the domain, roughly A$15–25 a year.
 
@@ -18,7 +18,7 @@ A one-page personal site, built in the style of eric-weinstein.com. It's plain H
 
 - [ ] Replace `images/headshot.jpg` with your photo. It's shown in black and white automatically, like Eric's
 - [ ] In `index.html`, put in your real LinkedIn, X and GitHub links (search `YOUR-`)
-- [ ] Find & Replace `alexblair.au` with the domain you actually buy. This covers the email address and the link-preview tags
+- [ ] Find & Replace `alexblair.dev` with the domain you actually buy. This covers the email address and the link-preview tags
 - [ ] Read the bio and check you're comfortable with what it says publicly about your Fortescue role (worth a glance at the company's social media policy)
 - [ ] Optional: un-hide "Selected praise" or "Writing & talks" when you have content for them. The instructions are in the file
 
@@ -27,7 +27,7 @@ A one-page personal site, built in the style of eric-weinstein.com. It's plain H
 ### 1. Buy the domain
 
 - **Cloudflare Registrar** (dash.cloudflare.com → Domain Registration). It sells at cost with no renewal price jump: about US$10.46 a year for a `.com`.
-- If you'd rather have a `.au` (e.g. `alexblair.au`), any Australian registrar such as VentraIP will do. You need an Australian presence, which as a resident you have. Then add the domain to a free Cloudflare account so steps 4 and 5 work the same way.
+- If you'd rather have a `.au` (e.g. `alexblair.dev`), any Australian registrar such as VentraIP will do. You need an Australian presence, which as a resident you have. Then add the domain to a free Cloudflare account so steps 4 and 5 work the same way.
 
 ### 2. Put the files on GitHub
 
