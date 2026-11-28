@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<!--
+  ================================================================
+  ALEX BLAIR — PERSONAL WEBSITE
+  ================================================================
+  How this file works (plain-English):
+  - Everything you SEE on the site lives in this one file.
+  - Text between tags is what shows up, e.g. <p>This shows</p>.
+  - Lines like this one (between <!- - and - ->) are NOTES. Browsers
+    ignore them; they're just here to guide you.
+  - Look and feel (fonts, colours, spacing) lives in style.css.
+  - Search this file for "EDIT" to find every place you'll want to change.
+  ================================================================
+-->
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- EDIT: the browser-tab title and the summary Google shows -->
+  <title>Alex Blair</title>
+  <meta name="description" content="Alex Blair works on autonomous systems in heavy industry, with a background in industrial networks, operational technology and cybersecurity.">
+
+  <!-- Link previews on LinkedIn, X, Slack, iMessage etc.
+       EDIT: replace alexblair.au with your real domain once you buy it. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alex Blair">
+  <meta property="og:description" content="Operations and technology leader. Autonomy, networks, cybersecurity.">
+  <meta property="og:url" content="https://sythics.github.io/">
+  <meta property="og:image" content="https://sythics.github.io/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ BANNER + PHOTO ============ -->
+  <header class="banner" role="img" aria-label="Topographic map with a planned haul route"></header>
+
+  <main class="page">
+
+    <!-- EDIT: to change your photo, replace images/headshot.jpg with your own
+         (square, at least 600x600 px). It's shown in black and white automatically. -->
+    <img class="headshot" src="images/headshot.jpg" alt="Portrait of Alex Blair" width="160" height="160">
+
+    <!-- ============ NAME + INTERESTS LINE ============ -->
+    <section class="intro">
+      <h1>Alex Blair</h1>
+      <!-- EDIT: the one-line list of what you're about. Keep the light last item. -->
+      <p class="interests">
+        Mostly Autonomy, Robotics, Physical AI, Networks, Cybersecurity,
+        Operations, Film, Storytelling, Wine, Cooking and Reading (Daily).
+      </p>
+      <p class="meta">
+        <span>Perth, Western Australia</span>
+        <span class="dot">·</span>
+        <!-- EDIT: put your real X and GitHub links in the href="..." parts,
+             and replace hello@alexblair.au with your real email (it appears twice). -->
+        <a href="https://www.linkedin.com/in/alex-blair/">LinkedIn</a>
+        <!-- EDIT: add your X link here when ready:
+        <span class="dot">·</span>
+        <a href="https://x.com/YOUR-X-HANDLE">X</a> -->
+        <span class="dot">·</span>
+        <a href="https://github.com/Sythics">GitHub</a>
+        <!-- EDIT: add your email once your domain is set up:
+        <span class="dot">·</span>
+        <a href="mailto:hello@alexblair.au">Email</a> -->
+      </p>
+    </section>
+
+    <!-- ============ BIO ============ -->
+    <section>
+      <h2>About</h2>
+      <!-- EDIT: written in the third person, like a speaker bio. Keep it short. -->
+      <p>
+        Alex Blair works on autonomous systems in heavy industry, where he leads autonomy
+        support for a Western Australian resources company. His background spans industrial
+        networks, operational technology and cybersecurity.
+      </p>
+      <p>
+        A communicator by training and a technologist by temperament, he is as comfortable in a
+        control room as in a boardroom, and at his best translating between the two. He studied
+        communications at The University of Western Australia and holds a Master of Cyber
+        Security from Edith Cowan University.
+      </p>
+    </section>
+
+    <!-- ============ FOCUS AREAS ============ -->
+    <section>
+      <h2>What I work on</h2>
+      <!-- EDIT: each <li> is one item. Copy a whole <li>...</li> block to add another. -->
+      <ul class="focus">
+        <li>
+          <h3>Autonomy in the real world</h3>
+          <p>Keeping driverless fleets safe, available and productive across multiple sites.</p>
+        </li>
+        <li>
+          <h3>Operations &amp; reliability</h3>
+          <p>Incident command, support models and uptime for systems that can't go down.</p>
+        </li>
+        <li>
+          <h3>Networks</h3>
+          <p>The radio, LTE and control systems that autonomous machines depend on.</p>
+        </li>
+        <li>
+          <h3>Cybersecurity</h3>
+          <p>Governance and security where availability is a safety issue.</p>
+        </li>
+        <li>
+          <h3>Physical AI</h3>
+          <p>Applying AI to machines, control rooms and operational decision-making.</p>
+        </li>
+        <li>
+          <h3>Teams</h3>
+          <p>Building support teams that perform under pressure.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section>
+      <h2>Experience</h2>
+      <!-- EDIT: add or remove names in the "Earlier" line as you like. -->
+      <ol class="timeline">
+        <li><span class="when">Now</span><div><strong>Superintendent, Autonomy Support</strong> — WA resources company</div></li>
+        <li><span class="when">Earlier</span><div><strong>WesTrac Cat</strong> · <strong>AVI</strong> · <strong>Accenture</strong> · <strong>IBM</strong> · <strong>Walt Disney World</strong></div></li>
+        <li><span class="when">Study</span><div><strong>Edith Cowan University</strong> — Master of Cyber Security<br><strong>The University of Western Australia</strong> — BA, Communication &amp; Media Studies</div></li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <!-- The year below updates itself. -->
+    <p>© <span id="year">2026</span> Alex Blair · Views are my own.</p>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
