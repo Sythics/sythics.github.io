@@ -1,0 +1,25 @@
+# Alex Blair
+
+> Alex Blair works on autonomous systems in heavy industry, where he leads autonomy support for a Western Australian resources company. His background spans industrial networks, operational technology and cybersecurity. A communicator by training and a technologist by temperament, he is as comfortable in a control room as in a boardroom, and at his best translating between the two.
+
+- Location: Perth, Western Australia
+- Website: https://alexblair.dev
+- Email: hello@alexblair.dev
+- LinkedIn: https://www.linkedin.com/in/alex-blair/
+- GitHub: https://github.com/Sythics
+
+## Focus
+- Autonomy in the real world: keeping driverless fleets safe, available and productive across multiple sites
+- Operations and reliability: incident command, support models and uptime for systems that can't go down
+- Networks: the radio, LTE and control systems autonomous machines depend on
+- Cybersecurity: governance and security where availability is a safety issue
+- Physical AI: applying AI to machines, control rooms and operational decision-making
+- Teams: building support teams that perform under pressure
+
+## Experience
+- Now: Autonomy Support, Western Australian resources company
+- Earlier: WesTrac Cat, AVI, Accenture, IBM, Walt Disney World
+
+## Education
+- Master of Cyber Security, Edith Cowan University
+- BA, Communication and Media Studies, The University of Western Australia
